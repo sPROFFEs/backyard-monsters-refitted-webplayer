@@ -2,7 +2,7 @@
 (function() {
   "use strict";
 
-  const GAME_VERSION = "1.9.4-beta";
+  const GAME_VERSION = "1.9.7-beta";
 
   const isGitHubPages =
     typeof window !== "undefined" &&

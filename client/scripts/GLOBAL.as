@@ -43,7 +43,7 @@ package {
 
         public static var cdnUrl:String = CONFIG::CDN_URL;
 
-        public static var apiVersionSuffix:String = "v1.9.4-beta";
+        public static var apiVersionSuffix:String = "v1.9.7-beta";
 
         public static var connectionCounter:int;
 
@@ -1882,6 +1882,10 @@ package {
             }
             else {
                 UI2.ResizeHandler(param1);
+                // Loading can begin before the first yard enables ResizeLayer.
+                if (PLEASEWAIT._mc) {
+                    PLEASEWAIT._mc.Resize();
+                }
             }
             if (MAP.instance) {
                 MAP.instance.redrawAfterResize();
